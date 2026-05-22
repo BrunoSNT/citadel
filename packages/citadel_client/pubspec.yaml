@@ -1,0 +1,27 @@
+name: citadel_client
+description: Flutter frontend for Citadel.
+version: 0.0.1
+
+publish_to: 'none'
+
+environment:
+  sdk: ^3.13.0-103.1.beta
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/fonts/
+
+dependencies:
+  dio: ^5.9.2
+  flutter_riverpod: ^3.3.1
+  riverpod_annotation: ^4.0.2
+  citadel_shared:
+    path: ../citadel_shared
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  riverpod_generator: ^4.0.3
+  build_runner: ^2.4.9

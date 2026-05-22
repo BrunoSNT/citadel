@@ -1,0 +1,21 @@
+{
+  "files.exclude": {
+    "**/.dart_tool": true,
+    "**/.pub-cache": true,
+    "**/pubspec.lock": true,
+    "**/.idea": true,
+    "**/.gitignore": true,
+    "**/.metadata": true,
+    "**/citadel.iml": true,
+    "**/citadel_client.iml": true,
+    "**/analysis_options.yaml": true,
+    "**/linux": true,
+    "**/macos": true,
+    "**/windows": true,
+    "**/android": true,
+    "**/ios": true,
+    "**/web": true,
+    "**/*.g.dart": true,
+    "**/*.freezed.dart": true,
+  }
+}

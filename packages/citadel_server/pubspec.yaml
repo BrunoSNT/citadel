@@ -1,0 +1,20 @@
+name: citadel_server
+description: A new Dart Frog application
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  dio: ^5.9.2
+  postgres: ^3.5.11
+  dart_frog: ^1.2.6
+  dart_jsonwebtoken: ^3.4.1
+  dart_frog_auth: ^1.2.2
+  citadel_shared:
+    path: ../citadel_shared
+
+dev_dependencies:
+  mocktail: ^1.0.0
+  test: ^1.0.0
